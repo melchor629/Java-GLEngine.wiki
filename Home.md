@@ -34,4 +34,4 @@ public class Demo extends Game {
 }
 ```
 
-For rendering a plane, you can use the classes `org.melchor629.engine.gl.BufferObject` and `org.melchor629.engine.gl.VAO` for creating needed VBO and VAO. You need also a `org.melchor629.engine.gl.ShaderProgram` (Shader) for you game to work. With this, you can now render a plane. Some examples can be found on [Tests folder](https://github.com/melchor629/Java-GLEngine/tree/master/src/main/demo/)
+For rendering a plane, you can use the classes `org.melchor629.engine.gl.BufferObject` and `org.melchor629.engine.gl.VertexArrayObject` for creating needed VBO and VAO. You need also a `org.melchor629.engine.gl.ShaderProgram` (Shader) for you game to work. With this, you can now render a plane. Some examples can be found on [Tests folder](https://github.com/melchor629/Java-GLEngine/tree/master/src/main/demo/)
